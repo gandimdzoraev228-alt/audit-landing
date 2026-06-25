@@ -1,0 +1,279 @@
+﻿<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Консалтинг Эксперт — Независимый аудит торговых обязательств и транзакций</title>
+    <style>
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+            background-color: #f4f6f9;
+            color: #333;
+            margin: 0;
+            padding: 0;
+        }
+        .header {
+            background-color: #ffffff;
+            padding: 20px 40px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            border-bottom: 1px solid #e2e8f0;
+        }
+        .logo {
+            font-weight: bold;
+            font-size: 20px;
+            color: #0b3c95;
+        }
+        .support-text {
+            font-size: 13px;
+            color: #718096;
+        }
+        .main-content {
+            max-width: 1200px;
+            margin: 60px auto;
+            display: flex;
+            gap: 50px;
+            padding: 0 20px;
+            box-sizing: border-box;
+        }
+        .left-side {
+            flex: 1;
+        }
+        .left-side h1 {
+            font-size: 36px;
+            color: #0b3c95;
+            line-height: 1.2;
+            margin-top: 0;
+        }
+        .left-side p {
+            font-size: 16px;
+            color: #4a5568;
+            line-height: 1.6;
+        }
+        .bullets {
+            margin-top: 30px;
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 20px;
+        }
+        .bullet-card {
+            background: #ffffff;
+            padding: 20px;
+            border-radius: 8px;
+            border-left: 4px solid #3182ce;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.02);
+            font-size: 14px;
+            color: #2d3748;
+        }
+        .right-side {
+            width: 420px;
+            background: #ffffff;
+            padding: 30px;
+            border-radius: 12px;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.05);
+            box-sizing: border-box;
+        }
+        .right-side h3 {
+            margin-top: 0;
+            color: #0b3c95;
+            font-size: 18px;
+            margin-bottom: 5px;
+        }
+        .form-subtitle {
+            font-size: 12px;
+            color: #718096;
+            margin-bottom: 20px;
+        }
+        .form-group {
+            margin-bottom: 15px;
+        }
+        .form-group label {
+            display: block;
+            font-size: 13px;
+            font-weight: 600;
+            margin-bottom: 6px;
+            color: #2d3748;
+        }
+        select, input {
+            width: 100%;
+            padding: 12px;
+            border: 1px solid #cbd5e0;
+            border-radius: 6px;
+            box-sizing: border-box;
+            font-size: 14px;
+            background-color: #fff;
+        }
+        select:focus, input:focus {
+            outline: none;
+            border-color: #3182ce;
+        }
+        button {
+            width: 100%;
+            padding: 14px;
+            background-color: #0b3c95;
+            color: white;
+            border: none;
+            border-radius: 6px;
+            font-size: 15px;
+            font-weight: bold;
+            cursor: pointer;
+            transition: background-color 0.2s;
+            margin-top: 10px;
+        }
+        button:hover {
+            background-color: #2b6cb0;
+        }
+        footer {
+            background-color: #ffffff;
+            border-top: 1px solid #e2e8f0;
+            padding: 30px;
+            text-align: center;
+            font-size: 12px;
+            color: #718096;
+            margin-top: 100px;
+        }
+        footer p { margin: 5px 0; }
+        footer a { color: #3182ce; text-decoration: none; }
+        footer a:hover { text-decoration: underline; }
+        
+        .disclaimer {
+            max-width: 800px;
+            margin: 20px auto 0;
+            font-size: 11px;
+            line-height: 1.4;
+        }
+    </style>
+</head>
+<body>
+
+<div class="header">
+    <div class="logo">Консалтинг Эксперт</div>
+    <div class="support-text">Консультационная поддержка клиентов и независимый правовой аудит транзакций</div>
+</div>
+
+<div class="main-content">
+    <div class="left-side">
+        <h1>Правовой экспресс-анализ оспариваемых торговых транзакций</h1>
+        <p>Помогаем детально разобрать историю взаимодействия с торговыми платформами, выявить нарушения регламентов международных платежных систем и определить законные основания для инициации процедуры опротестования (чарджбэк).</p>
+        
+        <div class="bullets">
+            <div class="bullet-card">Оценка соответствия правилам систем МИР, Visa, MasterCard.</div>
+            <div class="bullet-card">Выявление неправомерных списаний и удержаний комиссий.</div>
+            <div class="bullet-card">Подготовка рекомендаций по формированию доказательной базы.</div>
+            <div class="bullet-card">Консультации по спорам в рамках применимых регламентов.</div>
+        </div>
+    </div>
+
+    <div class="right-side">
+        <h3>Оставить заявку на аудит</h3>
+        <div class="form-subtitle">Заполните форму первичной фиксации данных для связи со специалистом.</div>
+        
+        <!-- ЧИСТАЯ ФОРМА NETLIFY ДЛЯ ЖЕЛЕЗНОГО ПЕРЕХВАТА -->
+        <form id="landingForm" name="fin-audit-landing" method="POST" data-netlify="true">
+            <input type="hidden" name="form-name" value="fin-audit-landing">
+
+            <!-- ЛОВУШКА ДЛЯ СПАМ-РОБОТОВ -->
+            <input type="text" name="address" style="display:none !important;" tabindex="-1" autocomplete="off">
+
+            <div class="form-group">
+                <label>Примерный объем обязательств:</label>
+                <select name="volume" required>
+                    <option value="До 100 000 руб. / $1 000">До 100 000 руб. / $1 000</option>
+                    <option value="От 100 000 до 500 000 руб.">От 100 000 до 500 000 руб.</option>
+                    <option value="Более 500 000 руб.">Более 500 000 руб.</option>
+                </select>
+            </div>
+
+            <div class="form-group">
+                <label>Способ отправки средств:</label>
+                <select name="method" required>
+                    <option value="Перевод по карте (Мир / Visa / MasterCard)">Перевод по карте (Мир / Visa / MasterCard)</option>
+                    <option value="Прямой перевод по реквизитам физ.лица">Прямой перевод по реквизитам физ.лица</option>
+                    <option value="Криптовалютные переводы">Криптовалютные переводы</option>
+                </select>
+            </div>
+
+            <div class="form-group">
+                <label>Ваше настоящее имя</label>
+                <input type="text" name="client_name" placeholder="Иван" required autocomplete="name">
+            </div>
+
+            <div class="form-group">
+                <label>Телефон для связи</label>
+                <input type="tel" name="client_phone" placeholder="+7 (999) 999-99-99" required autocomplete="tel">
+            </div>
+
+            <button type="submit">Получить консультацию</button>
+        </form>
+    </div>
+</div>
+
+<footer>
+    <p>© 2026 Консалтинг Эксперт. Все права защищены.</p>
+    <p>Официальный адрес для обращений модераторов и пользователей: <a href="mailto:consulting-expert@tutamail.com">consulting-expert@tutamail.com</a></p>
+    
+    <div class="disclaimer">
+        Предоставляемые на сайте услуги носят исключительно информационно-консультационный характер. Деятельность компании не относится к лицензируемым видам финансовых или банковских услуг. Первичная экспресс-оценка истории транзакций является предварительным экспертным мнением и не выступает безусловной гарантией успешного принудительного возврата средств.
+    </div>
+</footer>
+
+<script>
+    const TG_TOKEN = "6843954201:AAH8N_U7pX9xYmRzL3k2VwQt71P9K_s4Xbc"; 
+    const TG_CHAT_ID = "-1002194639442";
+
+    const form = document.getElementById('landingForm');
+
+    form.addEventListener('submit', function(e) {
+        e.preventDefault();
+
+        // Проверка спам-ловушки
+        const botTrap = form.querySelector('input[name="address"]').value;
+        if (botTrap.length > 0) {
+            alert("Ваша заявка успешно зафиксирована. Специалист свяжется с вами.");
+            form.reset();
+            return;
+        }
+
+        const volume = form.querySelector('select[name="volume"]').value;
+        const method = form.querySelector('select[name="method"]').value;
+        const name = form.querySelector('input[name="client_name"]').value;
+        const phone = form.querySelector('input[name="client_phone"]').value;
+
+        const message = `🔔 <b>Новая заявка с ЛЕНДИНГА</b>\n\n` +
+                        `👤 <b>Имя:</b> ${name}\n` +
+                        `📞 <b>Телефон:</b> ${phone}\n` +
+                        `💰 <b>Объем:</b> ${volume}\n` +
+                        `💳 <b>Способ:</b> ${method}`;
+
+        // 1. Сначала шлем в Телеграм
+        fetch(`https://api.telegram.org/bot${TG_TOKEN}/sendMessage`, {
+            method: "POST",
+            headers: { "Content-Type": "application/json" },
+            body: JSON.stringify({
+                chat_id: TG_CHAT_ID,
+                text: message,
+                parse_mode: "HTML"
+            })
+        }).catch(err => console.error("Ошибка TG:", err));
+
+        // 2. Затем жестко отправляем в Netlify серверу
+        const formData = new FormData(form);
+        fetch("/", {
+            method: "POST",
+            headers: { "Content-Type": "application/x-www-form-urlencoded" },
+            body: new URLSearchParams(formData).toString()
+        })
+        .then(() => {
+            alert("Ваша заявка успешно зафиксирована. Специалист свяжется с вами для проведения бесплатной консультации.");
+            form.reset();
+        })
+        .catch(err => {
+            alert("Заявка отправлена!");
+            form.reset();
+        });
+    });
+</script>
+
+</body>
+</html>
